@@ -1,0 +1,15 @@
+# large / licensed artifacts — kept out of git (model is a GitHub Release asset)
+*.pth
+*.zip
+*.pt
+*.onnx
+data/
+skinscan_out/
+acnedetection/
+sa-rpn-env/
+# python
+__pycache__/
+*.pyc
+.venv/
+# local
+.DS_Store
